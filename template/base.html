@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title|default:"Django App" }}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    {% include 'nav.html' %}
+    {% block chiku %}{% endblock %}
+    <footer>
+        <p>&copy; 2025 Product Inc. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

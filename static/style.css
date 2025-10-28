@@ -1,0 +1,303 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    scroll-behavior: smooth; /* Added smooth scrolling */
+}
+
+
+
+/* Navbar */
+header {
+    background-color: #111; /* Darker for contrast */
+    padding: 1rem 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap; /* Responsive nav */
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00bfff;
+    transform: scale(1.1);
+}
+
+
+
+/* Hero */
+.hero {
+    background: linear-gradient(120deg, #007bff, #00bfff);
+    color: white;
+    text-align: center;
+    padding: 140px 20px;
+    border-bottom-left-radius: 80px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.cta-btn {
+    background-color: white;
+    color: #007bff;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+}
+
+.cta-btn:hover {
+    background-color: #007bff;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+
+/* Features */
+.features {
+    background-color: #f0f8ff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.feature-card {
+    display: inline-block;
+    width: 28%;
+    background-color: white;
+    margin: 15px;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.feature-card h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+
+
+/* Pricing */
+.pricing {
+    background-color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.pricing-plan {
+    display: inline-block;
+    width: 40%;
+    margin: 15px;
+    padding: 35px 25px;
+    background: #f8f9fa;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-plan:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.pricing-plan h3 {
+    color: #007bff;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.pricing-plan p {
+    color: #444;
+}
+
+
+
+/* Contact */
+.contact {
+    background-color: #007bff;
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+    border-top-right-radius: 80px;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+
+
+/* Form */
+.form-section {
+    background: white;
+    width: 380px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.form-section:hover {
+    transform: scale(1.02);
+}
+
+.form-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #007bff;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+    background-color: #f9f9f9;
+}
+
+form input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.4);
+    background-color: #fff;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+form button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.success {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+}
+
+
+
+/* Responsive */
+@media (max-width: 992px) {
+    .feature-card,
+    .pricing-plan {
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    .feature-card,
+    .pricing-plan {
+        width: 80%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .cta-btn {
+        padding: 12px 25px;
+    }
+
+    nav ul li {
+        margin: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .form-section {
+        width: 90%;
+        padding: 20px;
+    }
+
+    form button {
+        font-size: 15px;
+        padding: 10px;
+    }
+}

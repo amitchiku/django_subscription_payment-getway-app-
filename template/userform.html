@@ -1,0 +1,13 @@
+{% load static %}
+<section class="form-section">
+  <h2>Calculator Form</h2>
+  <form method="POST" action="{% url 'submitform' %}">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">Add Numbers</button>
+  </form>
+
+  {% if output %}
+  <p class="success">Result: {{ output }}</p>
+  {% endif %}
+</section>
